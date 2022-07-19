@@ -10,6 +10,8 @@ Following use cases are being implemented in Metabase during Q3 of 2022.
 
 **3. Alignment of filters for mobile responsiveness -** As a user, I can use the dashboards on my phone and apply any filters without any difficulty.
 
+- Conditional formatting in text for big number
+
 ## Custom Dashboard
 
 Following use cases are being implemented using a custom dashboard during Q3 of 2022.
