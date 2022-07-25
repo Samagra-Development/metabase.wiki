@@ -10,7 +10,7 @@ Following use cases are being implemented in Metabase during Q3 of 2022.
 
 **3. Alignment of filters for mobile responsiveness -** As a user, I can use the dashboards on my phone and apply any filters without any difficulty.
 
-- Conditional formatting in text for big number
+**4. Choosing color for text in big number visualisation -** As a user, I can select a font color when using the big number visualisation.
 
 ## Custom Dashboard
 
@@ -81,6 +81,21 @@ Currently, there is an alignment issue with the filters on dashboards, when used
 ![image](https://user-images.githubusercontent.com/96038973/179507457-4afd42ad-1048-4b6a-a256-2b8bc2a91a9e.png)
 
 This issue needs to be fixed for all kinds of mobile devices.
+
+### 4. Choosing color for text in big number visualisation
+
+As a user, I can select a font color when using the big number visualisation.
+
+#### User Stories
+
+1. User asks a question and chooses to create the Big Number Visualisation.
+
+2. User clicks on 'Settings' on the side menubar.
+
+3. User clicks on 'Choose Text Color' to change the color of the text in big number visualisation.
+
+![image](https://user-images.githubusercontent.com/96038973/180737014-79ad8d6b-ecec-49a5-a5f2-7f3dd7a85968.png)
+![image](https://user-images.githubusercontent.com/96038973/180737042-074b858a-d62e-4293-ae30-5fd795f9ab7e.png)
 
 ## Custom Dashboard
 
