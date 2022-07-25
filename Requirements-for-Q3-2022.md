@@ -92,10 +92,10 @@ As a user, I can select a font color when using the big number visualisation.
 
 2. User clicks on 'Settings' on the side menubar.
 
-3. User clicks on 'Choose Text Color' to change the color of the text in big number visualisation.
+3. User chooses different conditions and then sets a color if the text meets the condition.
 
-![image](https://user-images.githubusercontent.com/96038973/180737014-79ad8d6b-ecec-49a5-a5f2-7f3dd7a85968.png)
-![image](https://user-images.githubusercontent.com/96038973/180737042-074b858a-d62e-4293-ae30-5fd795f9ab7e.png)
+![image](https://user-images.githubusercontent.com/96038973/180779054-bf403f3a-1091-43b9-9b1c-0d6a8da27773.png)
+![image](https://user-images.githubusercontent.com/96038973/180779124-47a57d2b-2cb2-4b21-b202-eab13be3a295.png)
 
 ## Custom Dashboard
 
